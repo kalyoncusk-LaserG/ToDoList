@@ -215,6 +215,13 @@
       "tab": "P",
       "pri": "green",
       "text": "Gelen e-arşiv servis faturasını kontrol et ve dosyala"
+    },
+    {
+      "id": "2026-11-30-001",
+      "date": "2026-11-30",
+      "tab": "I",
+      "pri": "red",
+      "text": "Banka ek hesap faiz tutarının bugün olan son ödeme gününde ödendiğini kontrol et"
     }
   ],
   "commands": [
