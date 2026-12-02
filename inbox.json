@@ -236,6 +236,20 @@
       "tab": "P",
       "pri": "green",
       "text": "Gelen e-fatura belgesini kontrol et ve dosyala"
+    },
+    {
+      "id": "2026-12-02-001",
+      "date": "2026-12-02",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Hafta sonu planlı elektrik kesintisi için cihaz kapatma ve veri yedekleme önlemlerini planla"
+    },
+    {
+      "id": "2026-12-02-002",
+      "date": "2026-12-02",
+      "tab": "I",
+      "pri": "green",
+      "text": "Oda tedarikçi buluşması başvurusunu değerlendir (son tarih gelecek hafta başı)"
     }
   ],
   "commands": [
