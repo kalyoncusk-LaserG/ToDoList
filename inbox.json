@@ -250,6 +250,13 @@
       "tab": "I",
       "pri": "green",
       "text": "Oda tedarikçi buluşması başvurusunu değerlendir (son tarih gelecek hafta başı)"
+    },
+    {
+      "id": "2026-12-03-001",
+      "date": "2026-12-03",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Yarınki destek programı bilgilendirme toplantısına katılım için kayıt yaptır"
     }
   ],
   "commands": [
