@@ -257,6 +257,27 @@
       "tab": "I",
       "pri": "yellow",
       "text": "Yarınki destek programı bilgilendirme toplantısına katılım için kayıt yaptır"
+    },
+    {
+      "id": "2026-12-04-001",
+      "date": "2026-12-04",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Sanayide dijital dönüşüm zirvesi için 8 Aralık öncesi kayıt yaptır"
+    },
+    {
+      "id": "2026-12-04-002",
+      "date": "2026-12-04",
+      "tab": "I",
+      "pri": "green",
+      "text": "Yatırım hesabı yıllık mutabakat işlemini yıl sonuna kadar tamamla"
+    },
+    {
+      "id": "2026-12-04-003",
+      "date": "2026-12-04",
+      "tab": "I",
+      "pri": "green",
+      "text": "Gelen e-arşiv elektrik faturasını kontrol et ve dosyala"
     }
   ],
   "commands": [
