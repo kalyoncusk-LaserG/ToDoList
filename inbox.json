@@ -278,6 +278,13 @@
       "tab": "I",
       "pri": "green",
       "text": "Gelen e-arşiv elektrik faturasını kontrol et ve dosyala"
+    },
+    {
+      "id": "2026-12-05-001",
+      "date": "2026-12-05",
+      "tab": "I",
+      "pri": "green",
+      "text": "Yıl sonuna kadar yatırım yükümlülüğüne ilişkin yeni yayımlanan kriterleri incele ve uygunluğu değerlendir"
     }
   ],
   "commands": [
