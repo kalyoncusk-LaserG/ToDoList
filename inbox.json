@@ -313,6 +313,34 @@
       "tab": "I",
       "pri": "yellow",
       "text": "Yarınki kurum etkinliği için katılım kararı ver ve gerekirse kayıt yaptır"
+    },
+    {
+      "id": "2026-12-10-001",
+      "date": "2026-12-10",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Banka skor yenilemesi için istenen yıllık ve dönemsel beyannameleri muhasebeden temin edip bankaya ilet"
+    },
+    {
+      "id": "2026-12-10-002",
+      "date": "2026-12-10",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Gelecek hafta yapılacak çevrim içi ülke bilgilendirme toplantısına katılım kararı ver ve gerekirse kayıt yaptır"
+    },
+    {
+      "id": "2026-12-10-003",
+      "date": "2026-12-10",
+      "tab": "I",
+      "pri": "green",
+      "text": "Destek programı çağrısının güncellenen başvuru takvimini incele ve başvuru uygunluğunu değerlendir"
+    },
+    {
+      "id": "2026-12-10-004",
+      "date": "2026-12-10",
+      "tab": "I",
+      "pri": "green",
+      "text": "Site yönetiminin ödeme protokolü bilgilendirmesini incele"
     }
   ],
   "commands": [
