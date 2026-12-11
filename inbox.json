@@ -341,6 +341,20 @@
       "tab": "I",
       "pri": "green",
       "text": "Site yönetiminin ödeme protokolü bilgilendirmesini incele"
+    },
+    {
+      "id": "2026-12-11-001",
+      "date": "2026-12-11",
+      "tab": "I",
+      "pri": "red",
+      "text": "Bugün son kayıt günü olan ücretsiz seminere katılım kararı ver, gerekirse kayıt yaptır"
+    },
+    {
+      "id": "2026-12-11-002",
+      "date": "2026-12-11",
+      "tab": "I",
+      "pri": "green",
+      "text": "Gelen üyelik anketini doldur"
     }
   ],
   "commands": [
