@@ -355,6 +355,13 @@
       "tab": "I",
       "pri": "green",
       "text": "Gelen üyelik anketini doldur"
+    },
+    {
+      "id": "2026-12-15-001",
+      "date": "2026-12-15",
+      "tab": "I",
+      "pri": "green",
+      "text": "Gelen fikri mülkiyet soru-cevap etkinliği duyurusunu incele ve katılım kararı ver"
     }
   ],
   "commands": [
