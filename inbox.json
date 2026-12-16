@@ -362,6 +362,13 @@
       "tab": "I",
       "pri": "green",
       "text": "Gelen fikri mülkiyet soru-cevap etkinliği duyurusunu incele ve katılım kararı ver"
+    },
+    {
+      "id": "2026-12-16-001",
+      "date": "2026-12-16",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Oda tarafından duyurulan tedarikçi buluşması başvurusunun uygunluğunu değerlendir; uygunsa son tarihten önce başvur"
     }
   ],
   "commands": [
