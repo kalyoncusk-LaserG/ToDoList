@@ -369,6 +369,13 @@
       "tab": "I",
       "pri": "yellow",
       "text": "Oda tarafından duyurulan tedarikçi buluşması başvurusunun uygunluğunu değerlendir; uygunsa son tarihten önce başvur"
+    },
+    {
+      "id": "2026-12-17-001",
+      "date": "2026-12-17",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Oda tarafından istenen ikili ekonomik toplantı görüş talebini değerlendir; görüş varsa son tarihten önce ilet"
     }
   ],
   "commands": [
