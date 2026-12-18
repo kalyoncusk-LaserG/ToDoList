@@ -376,6 +376,27 @@
       "tab": "I",
       "pri": "yellow",
       "text": "Oda tarafından istenen ikili ekonomik toplantı görüş talebini değerlendir; görüş varsa son tarihten önce ilet"
+    },
+    {
+      "id": "2026-12-18-001",
+      "date": "2026-12-18",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Kurum e-imza sisteminde atanan imza görevlerini son tarihten (31.12) önce tamamla"
+    },
+    {
+      "id": "2026-12-18-002",
+      "date": "2026-12-18",
+      "tab": "I",
+      "pri": "green",
+      "text": "Odadan gelen tecil/taksitlendirme duyurularını incele ve firmaya etkisini değerlendir"
+    },
+    {
+      "id": "2026-12-18-003",
+      "date": "2026-12-18",
+      "tab": "I",
+      "pri": "green",
+      "text": "Gelen elektrik e-arşiv faturalarını kontrol et ve ödemeyi planla"
     }
   ],
   "commands": [
