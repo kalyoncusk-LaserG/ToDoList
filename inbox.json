@@ -397,6 +397,20 @@
       "tab": "I",
       "pri": "green",
       "text": "Gelen elektrik e-arşiv faturalarını kontrol et ve ödemeyi planla"
+    },
+    {
+      "id": "2026-12-19-001",
+      "date": "2026-12-19",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Gelecek hafta yapılacak yurt dışı yatırım bilgilendirme toplantısına katılım kararı ver ve gerekirse kayıt yaptır"
+    },
+    {
+      "id": "2026-12-19-002",
+      "date": "2026-12-19",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Yıl sonunda yürürlüğe girecek yeni ihracat mevzuatı yükümlülükleri için firmaya etkisini değerlendir ve bilgilendirme toplantısına katılım kararı ver"
     }
   ],
   "commands": [
