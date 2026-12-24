@@ -411,6 +411,16 @@
       "tab": "I",
       "pri": "yellow",
       "text": "Yıl sonunda yürürlüğe girecek yeni ihracat mevzuatı yükümlülükleri için firmaya etkisini değerlendir ve bilgilendirme toplantısına katılım kararı ver"
+    },
+    {
+      "id": "2026-12-24-001",
+      "date": "2026-12-24",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Bankanın istediği mali evrakları (beyanname ve mizan) hazır olduğundan bankaya ilet",
+      "subs": [
+        "Müşavirden gelen evrakları kontrol et"
+      ]
     }
   ],
   "commands": [
