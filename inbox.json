@@ -421,6 +421,20 @@
       "subs": [
         "Müşavirden gelen evrakları kontrol et"
       ]
+    },
+    {
+      "id": "2026-12-26-001",
+      "date": "2026-12-26",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Odadan gelen yeni yönetmelik duyurusunu incele ve tesise etkisini değerlendir"
+    },
+    {
+      "id": "2026-12-26-002",
+      "date": "2026-12-26",
+      "tab": "P",
+      "pri": "green",
+      "text": "Gelen su faturasını son ödeme tarihinden önce öde"
     }
   ],
   "commands": [
