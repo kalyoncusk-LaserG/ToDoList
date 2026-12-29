@@ -435,6 +435,20 @@
       "tab": "P",
       "pri": "green",
       "text": "Gelen su faturasını son ödeme tarihinden önce öde"
+    },
+    {
+      "id": "2026-12-29-001",
+      "date": "2026-12-29",
+      "tab": "I",
+      "pri": "yellow",
+      "text": "Teknokent yönetiminin istediği destek alan proje bilgilerini derleyip ilet"
+    },
+    {
+      "id": "2026-12-29-002",
+      "date": "2026-12-29",
+      "tab": "I",
+      "pri": "green",
+      "text": "Kalite/çevre standardı bilgilendirme eğitimine katılım kararı ver (12 Ocak) ve gerekirse kayıt yaptır"
     }
   ],
   "commands": [
