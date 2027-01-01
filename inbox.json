@@ -449,6 +449,13 @@
       "tab": "I",
       "pri": "green",
       "text": "Kalite/çevre standardı bilgilendirme eğitimine katılım kararı ver (12 Ocak) ve gerekirse kayıt yaptır"
+    },
+    {
+      "id": "2027-01-01-001",
+      "date": "2027-01-01",
+      "tab": "I",
+      "pri": "green",
+      "text": "Yeni yayımlanan uzaktan çalışma duyurusunu incele ve personel planına etkisini değerlendir"
     }
   ],
   "commands": [
